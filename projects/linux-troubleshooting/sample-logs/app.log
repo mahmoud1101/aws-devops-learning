@@ -1,0 +1,4 @@
+INFO Application started
+WARNING Connection is slow
+ERROR Database connection failed
+INFO Application stopped
