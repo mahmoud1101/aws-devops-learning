@@ -24,4 +24,5 @@ Both file hashes matched exactly, verifying identical file contents.
 
 ## Cleanup
 
-Cloud resource cleanup is pending. Keep the local practice file and these notes.
+Cleanup complete: deleted the S3 practice object and empty bucket after verifying the download. Local copies and GitHub files were retained.
+
