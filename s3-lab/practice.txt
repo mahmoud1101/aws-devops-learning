@@ -1,0 +1,1 @@
+﻿I am learning private file storage in Amazon S3. This file contains no personal information or secrets.
