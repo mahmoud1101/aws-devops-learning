@@ -26,5 +26,6 @@ These tests do not prove that every possible AWS action is restricted.
 
 ## Cleanup
 
-Pending: confirm the EC2 lab server is stopped, then remove only the temporary lab resources.
+S3 and IAM cleanup complete: confirmed all three EC2 instances were stopped, detached the lab role, deleted the practice object and empty bucket, and deleted the dedicated lab role. EC2 instances and attached storage were retained; storage can still incur usage.
 Keep the project notes and policy examples in GitHub.
+
